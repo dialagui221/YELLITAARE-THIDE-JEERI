@@ -1,0 +1,9 @@
+# OCIDT Thidé – Netlify redirects (multi-pages)
+# Redirections propres pour les anciennes URLs
+/adhesion-ocidt    /adhesion.html  301
+/cotisation        /adhesion.html  301
+/espace-membre     /espace-membre.html  301
+/transparence      /transparence.html  301
+
+# 404 → page d'accueil
+/*    /index.html   404
